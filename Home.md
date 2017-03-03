@@ -1,1 +1,1 @@
-Goto 3 documents radio programming. 
+GoTo3 documents radio programming. 
